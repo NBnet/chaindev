@@ -24,11 +24,11 @@ serde_json = "1.0.154"
 serde_yml = "0.0.13"
 
 ruc = { version = "11.0.3", features = [ "cmd", "ssh" ] }
-vsdb = "17.0.19"
+vsdb = "19.0.4"
 
 tendermint = { version = "0.41.0", optional = true }
 tendermint-config = { version = "0.41.0", optional = true }
-toml_edit = { version = "0.25.19", optional = true }
+toml_edit = { version = "0.25.21", optional = true }
 
 [features]
 default = [ "beacon_based" ]
@@ -42,7 +42,7 @@ tendermint_based = [
     "toml_edit"
 ]
 
-# Kept as a feature gate. vsdb 17 has no parity/msgpack/compress features.
+# Kept as a feature gate. vsdb 19 has no parity/msgpack/compress features.
 vsdb_prelude = []
 
 [patch.crates-io]
