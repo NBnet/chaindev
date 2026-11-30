@@ -24,7 +24,7 @@ serde_json = "1.0.154"
 serde_yml = "0.0.13"
 
 ruc = { version = "11.0.3", features = [ "cmd", "ssh" ] }
-vsdb = "19.0.4"
+vsdb = "19.0.5"
 
 tendermint = { version = "0.41.0", optional = true }
 tendermint-config = { version = "0.41.0", optional = true }
