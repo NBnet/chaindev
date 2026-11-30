@@ -32,4 +32,4 @@ jobs:
     steps:
     - uses: actions/checkout@v2
     - name: CI jobs
-      run: rustup update stable; make ci
+      run: make ci
